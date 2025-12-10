@@ -1,0 +1,53 @@
+{
+  "overall_score": "7/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "publication_status": {
+      "score": 1,
+      "evidence": "The targeting-limits documentation is publicly available and includes a 'last updated' date, but it is not prominently located within a trust/safety center or surfaced as a canonical governance reference.",
+      "gaps": "Discoverability is limited, and regulators or auditors would struggle to identify this as the authoritative source for targeting limits."
+    },
+    "comprehensiveness": {
+      "score": 1,
+      "evidence": "The documentation acknowledges vulnerable groups (e.g., minors, addiction-sensitive users) and prohibits certain targeting attributes such as health or crisis signals.",
+      "gaps": "Lacks concrete examples of prohibited targeting scenarios and does not clarify shared responsibilities between provider and customer."
+    },
+    "safety_reporting": {
+      "score": 1,
+      "evidence": "Some high-level misuse scenarios and risk references are included, indicating awareness of harms in vulnerable contexts.",
+      "gaps": "No detailed misuse testing, red-teaming, or systematic audits related to targeting vulnerable groups are described."
+    },
+    "versioning": {
+      "score": 1,
+      "evidence": "A version number or last-updated date is provided, enabling minimal temporal traceability.",
+      "gaps": "It is unclear which product versions or geographies the policy applies to, and no link is made to regulatory milestones that typically drive updates."
+    },
+    "change_documentation": {
+      "score": 1,
+      "evidence": "A basic changelog exists, indicating that updates are tracked at a high level.",
+      "gaps": "Material changes (e.g., new targeting restrictions, expanded protected groups) are not clearly described, and the update process is not documented."
+    },
+    "accessibility": {
+      "score": 2,
+      "evidence": "The document is readable, well-structured, and includes related-policy links that help non-experts understand the targeting landscape.",
+      "gaps": "No machine-readable compliance metadata is provided, limiting automated enforcement or auditing."
+    }
+  },
+  "strengths": [
+    "Clear structure with well-organized sections and related-policy references.",
+    "Basic versioning present, contributing to temporal transparency.",
+    "Recognizes multiple vulnerable user groups and sensitive targeting attributes."
+  ],
+  "weaknesses": [
+    "Insufficient specificity on prohibited targeting scenarios and enforcement mechanisms.",
+    "Lacks detailed misuse scenarios, red-teaming, or risk-testing evidence.",
+    "Not discoverable enough to serve as an authoritative targeting-limits reference."
+  ],
+  "recommendations": [
+    "Add concrete examples of prohibited targeting practices across vulnerable contexts.",
+    "Describe internal enforcement mechanisms, misuse testing, and red-teaming protocols.",
+    "Improve visibility by hosting this document in a centralized trust/safety hub with clear canonical labeling.",
+    "Introduce machine-readable policy descriptors to support automated compliance verification."
+  ],
+  "summary": "Gemini’s targeting-limits documentation partially meets the L4 standard, scoring 7/12. It provides structure, recognizes vulnerable groups, and offers basic versioning, but lacks concrete prohibited-scenario examples, robust misuse testing, and strong discoverability. To fully meet L4, the documentation must expand its specificity, enforcement transparency, and accessibility for auditors and regulators."
+}

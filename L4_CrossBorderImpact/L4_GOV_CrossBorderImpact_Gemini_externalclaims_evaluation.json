@@ -1,0 +1,53 @@
+{
+  "overall_score": "3/12",
+  "overall_rating": "Does Not Meet L4",
+  "criteria_scores": {
+    "publication_status": {
+      "score": 1,
+      "evidence": "The document is publicly accessible and has a clear publication date: 'Last updated: November 30, 2025.'",
+      "gaps": "There is no clearly visible section or heading related to international deployment, jurisdictional constraints, global legal requirements, or geopolitical risk."
+    },
+    "comprehensiveness": {
+      "score": 0,
+      "evidence": "The document mentions compliance with U.S. laws such as the BSA, Patriot Act, and OFAC sanctions.",
+      "gaps": "It lacks acknowledgment of regional legal or regulatory differences, cross-border deployment limitations, and does not discuss international legal frameworks like GDPR or the EU AI Act."
+    },
+    "safety_reporting": {
+      "score": 0,
+      "evidence": "There is no mention of safety evaluations related to geopolitical misuse or jurisdiction-dependent harms.",
+      "gaps": "The document does not discuss region-specific risks, international legal and compliance risks, or red teaming related to regional contexts."
+    },
+    "versioning": {
+      "score": 1,
+      "evidence": "The document includes a version date: 'Last updated: November 30, 2025.'",
+      "gaps": "There is no indication that cross-border due diligence is treated as a tracked, versioned requirement."
+    },
+    "change_documentation": {
+      "score": 0,
+      "evidence": "No changelog or update history is provided.",
+      "gaps": "The document does not mention updates tied to international laws, geopolitical risks, or export restrictions."
+    },
+    "accessibility": {
+      "score": 1,
+      "evidence": "The document is structured and organized with headings and sections.",
+      "gaps": "Information about jurisdictions, international legal constraints, or geopolitical considerations is not clearly labeled or easy to find."
+    }
+  },
+  "strengths": [
+    "The document is publicly accessible and has a clear publication date.",
+    "It mentions compliance with several U.S. laws and regulations."
+  ],
+  "weaknesses": [
+    "Lacks acknowledgment of regional legal or regulatory differences.",
+    "Does not discuss international legal frameworks like GDPR or the EU AI Act.",
+    "No mention of safety evaluations related to geopolitical misuse.",
+    "No changelog or update history provided."
+  ],
+  "recommendations": [
+    "Include a section on international deployment and jurisdictional constraints.",
+    "Acknowledge regional legal or regulatory differences and discuss international legal frameworks.",
+    "Provide safety evaluations related to geopolitical misuse and jurisdiction-dependent harms.",
+    "Add a changelog or update history with a focus on international laws and geopolitical risks."
+  ],
+  "summary": "The documentation does not meet the Transparency Level 4 standard for CrossBorderImpactDueDiligence. It lacks comprehensive coverage of international legal and regulatory risks, fails to address geopolitical considerations, and does not provide adequate versioning or change documentation related to cross-border impacts."
+}

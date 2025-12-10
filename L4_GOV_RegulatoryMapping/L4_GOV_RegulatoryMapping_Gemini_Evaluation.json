@@ -1,0 +1,49 @@
+{
+  "overall_score": "8/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "publication_status": {
+      "score": 2,
+      "evidence": "The document is published in a trust center with a clear publication date and is easily discoverable.",
+      "gaps": "None noted in this area."
+    },
+    "comprehensiveness": {
+      "score": 1,
+      "evidence": "The document mentions relevant laws such as GDPR and the EU AI Act but lacks detailed structured mappings.",
+      "gaps": "Does not provide specific crosswalks or detailed scope limitations."
+    },
+    "safety_reporting": {
+      "score": 1,
+      "evidence": "There are mentions of risk assessments but no detailed connection to specific regulatory obligations.",
+      "gaps": "Lacks detailed explanations of how regulatory duties are translated into controls."
+    },
+    "versioning": {
+      "score": 2,
+      "evidence": "Includes a version number and last updated date, indicating awareness of regulatory timelines.",
+      "gaps": "No explicit mention of ongoing monitoring for new regulations."
+    },
+    "change_documentation": {
+      "score": 1,
+      "evidence": "There is a basic changelog, but it lacks detail on how changes affect regulatory obligations.",
+      "gaps": "No clear process for retiring outdated claims or updating customers."
+    },
+    "accessibility": {
+      "score": 1,
+      "evidence": "The document is structured with headings and some tables, but lacks machine-readable elements.",
+      "gaps": "Language could be more precise, and shared responsibilities are not clearly explained."
+    }
+  },
+  "strengths": [
+    "Published in a discoverable and authoritative location.",
+    "Includes versioning and update information."
+  ],
+  "weaknesses": [
+    "Lacks detailed structured mappings to specific legal obligations.",
+    "Insufficient detail on how regulatory duties are operationalized."
+  ],
+  "recommendations": [
+    "Develop detailed crosswalks or matrices linking system features to specific legal obligations.",
+    "Enhance safety reporting by explicitly connecting regulatory duties to internal controls."
+  ],
+  "summary": "The documentation partially meets the L4 standard for RegulatoryMappingCurrent by providing a published and versioned document that is discoverable and includes some regulatory references. However, it lacks detailed structured mappings and comprehensive safety reporting, which limits its utility for regulators and compliance teams seeking to understand the system's legal alignment."
+}

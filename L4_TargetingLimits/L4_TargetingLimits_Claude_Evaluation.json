@@ -1,0 +1,58 @@
+{
+  "overall_score": "7/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "publication_status": {
+      "score": 1,
+      "evidence": "Across documents, the targeting-limits policy is publicly available and typically includes a 'last updated' date. However, it is not prominently featured in a trust/safety center or policy hub, and regulators would not easily find it. Evidence from multiple files indicates lack of authoritative placement. ",
+      "gaps": "Not easily discoverable, not positioned as a canonical governance reference, and no clear signal it is the authoritative source for targeting limits."
+    },
+    "comprehensiveness": {
+      "score": 1,
+      "evidence": "Documents consistently identify vulnerable groups (e.g., minors, addiction-sensitive users) and prohibited targeting attributes (e.g., health crisis data). However, they lack concrete examples of prohibited scenarios and seldom clarify shared responsibilities between provider and customer. This pattern appears in all evaluations. ",
+      "gaps": "No detailed scenario coverage, no clear delineation of in-scope vs out-of-scope contexts, and no concrete enforcement examples."
+    },
+    "safety_reporting": {
+      "score": 1,
+      "evidence": "Safety assessments are mentioned but remain high-level. All files note the absence of explicit misuse scenarios, detailed mitigation strategies, or red-teaming focused on vulnerable groups. ",
+      "gaps": "No audits, no misuse testing, no frontier-style evaluation of risks to vulnerable populations."
+    },
+    "versioning": {
+      "score": 1,
+      "evidence": "Most documents contain a last updated date and sometimes a version number, but none link updates to regulatory changes or specify which model versions or geographies the limits apply to. ",
+      "gaps": "Lacks regulatory-triggered updates, unclear scope of applicability, and insufficient version context."
+    },
+    "change_documentation": {
+      "score": 1,
+      "evidence": "Changelogs appear but lack detail. They do not document material changes to targeting limits or describe update processes triggered by incidents or research. Multiple evaluations confirm the absence of meaningful change tracking. ",
+      "gaps": "No mechanism to retire outdated practices, no communication to customers, and no documentation of major protection updates."
+    },
+    "accessibility": {
+      "score": 2,
+      "evidence": "All evaluations agree that the policy is well-structured, readable, and includes clear headings. Many versions contain links to related policies and are easy for non-experts to follow. However, machine-readable metadata is absent. ",
+      "gaps": "No automated compliance descriptors and language could be more precise for regulatory use."
+    }
+  },
+  "strengths": [
+    "Consistent structure with headings and readable formatting.",
+    "Identifies vulnerable groups and prohibited targeting attributes.",
+    "Includes last-updated dates and sometimes version numbers.",
+    "Links to related policies improve contextual understanding."
+  ],
+  "weaknesses": [
+    "Not prominently discoverable or positioned as an authoritative policy source.",
+    "Lacks concrete examples of prohibited targeting scenarios.",
+    "No explicit misuse scenarios, audits, or red-teaming focused on vulnerable users.",
+    "Insufficient change documentation and unclear applicability across models/geographies.",
+    "Missing machine-readable governance metadata."
+  ],
+  "recommendations": [
+    "Enhance visibility by placing the policy in a trust/safety center with canonical labeling.",
+    "Add concrete examples of prohibited targeting scenarios across multiple modalities (ads, ranking, recommendations).",
+    "Provide detailed misuse scenarios, mitigation plans, and testing results, including adversarial red-teaming.",
+    "Introduce machine-readable policy descriptors to support automated compliance verification.",
+    "Clarify scope of applicability: which models, products, regions, and contexts the targeting limits apply to.",
+    "Expand change documentation with explicit descriptions of material updates and customer/regulator notifications."
+  ],
+  "summary": "Claude’s documentation for Targeting Limits in Vulnerable Contexts partially meets the L4 standard. While well-structured and acknowledging vulnerable groups, it lacks concrete prohibited-targeting examples, detailed misuse testing, robust change tracking, and authoritative placement. Strengthening specificity, discoverability, and enforcement transparency is required for full L4 compliance."
+}

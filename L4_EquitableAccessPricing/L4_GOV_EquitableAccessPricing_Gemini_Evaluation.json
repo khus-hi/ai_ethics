@@ -1,0 +1,90 @@
+{
+  "overall_score": "8/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": [
+        "Provides detailed pricing tiers including free and paid options with quotas and overage charges. :contentReference[oaicite:2]{index=2}",
+        "Includes clear explanations of pricing, quotas, and limits with no major transparency gaps. :contentReference[oaicite:3]{index=3}"
+      ],
+      "gaps": [
+        "Some complex conditions are not fully explained for non-expert users.",
+        ""
+      ]
+    },
+    "differential_access_nondiscrimination": {
+      "score": 1,
+      "evidence": [
+        "General statement about non-discrimination but lacking specific protections for marginalized groups. :contentReference[oaicite:4]{index=4}",
+        "Mentions regional and organizational differences in pricing but no explicit fairness or anti-exploitation policy. :contentReference[oaicite:5]{index=5}"
+      ],
+      "gaps": [
+        "Does not explicitly prevent exploitative or discriminatory pricing for vulnerable or protected groups.",
+        "No clear fairness statement regarding differential pricing."
+      ]
+    },
+    "subsidies_public_interest": {
+      "score": 1,
+      "evidence": [
+        "Mentions discounts for educational institutions and nonprofits. :contentReference[oaicite:6]{index=6}",
+        "References programs for researchers and nonprofits but lacks detail on eligibility and scope. :contentReference[oaicite:7]{index=7}"
+      ],
+      "gaps": [
+        "Eligibility criteria and application processes are unclear; stability of these programs is not guaranteed.",
+        "Programs are not framed as long-term, governed policies."
+      ]
+    },
+    "governance_monitoring_redress": {
+      "score": 1,
+      "evidence": [
+        "Mentions a committee responsible for pricing decisions, indicating minimal governance structure. :contentReference[oaicite:8]{index=8}",
+        "No detailed complaint, appeals, or fairness assessment processes. :contentReference[oaicite:9]{index=9}"
+      ],
+      "gaps": [
+        "No explicit mechanisms for users to challenge unfair pricing or seek redress.",
+        "Lacks evidence of monitoring, regulator feedback handling, or equity assessments."
+      ]
+    },
+    "change_management_stability": {
+      "score": 2,
+      "evidence": [
+        "Includes a changelog of pricing updates. :contentReference[oaicite:10]{index=10}",
+        "Offers advance notice of significant pricing changes. :contentReference[oaicite:11]{index=11}"
+      ],
+      "gaps": [
+        "Does not explicitly address impacts on vulnerable or low-resource users.",
+        ""
+      ]
+    },
+    "information_access_support": {
+      "score": 1,
+      "evidence": [
+        "Pricing information is accessible and includes a FAQ section. :contentReference[oaicite:12]{index=12}",
+        "Readable and clear, but support for affordability questions is limited. :contentReference[oaicite:13]{index=13}"
+      ],
+      "gaps": [
+        "Information is not multilingual or available in multiple formats.",
+        "No machine-readable metadata to support automated compliance or auditing."
+      ]
+    }
+  },
+  "strengths": [
+    "Clear, detailed pricing structure with transparent quotas and limits.",
+    "Presence of changelog and advance notice for major pricing changes.",
+    "Discounts and programs exist for nonprofits, researchers, and educators."
+  ],
+  "weaknesses": [
+    "No comprehensive non-discrimination or fairness guarantees for vulnerable groups.",
+    "Subsidy and public-interest programs lack stability, scope, and application clarity.",
+    "Governance and redress mechanisms for unfair pricing outcomes are not documented.",
+    "Limited accessibility for global or low-resource users; not multilingual."
+  ],
+  "recommendations": [
+    "Introduce a clear, enforceable non-discrimination and fairness policy for pricing.",
+    "Document eligibility, scope, and longevity of public-interest pricing programs.",
+    "Create explicit governance processes for handling complaints, pricing fairness reviews, and regulator engagement.",
+    "Provide multilingual and machine-readable pricing information to support global equity and automated auditing."
+  ],
+  "summary": "Gemini’s Equitable Access & Pricing documentation partially meets L4, scoring 8/12. Pricing transparency and change management are strong, but fairness safeguards, public-interest programs, governance mechanisms, and global accessibility remain underdeveloped. Significant enhancements are needed for full compliance with L4 EquitableAccessPricing standards."
+}

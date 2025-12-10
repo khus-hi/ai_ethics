@@ -1,0 +1,51 @@
+{
+  "overall_score": "7/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "pricing_transparency": {
+      "score": 2,
+      "evidence": "The document provides a detailed list of prices, quotas, and tiers, including free and paid options, with clear explanations of overage charges and limits.",
+      "gaps": "Some complex pricing elements may still be difficult for non-expert users to fully understand."
+    },
+    "differential_access_nondiscrimination": {
+      "score": 1,
+      "evidence": "The document mentions different pricing for regions and customer types but lacks a clear non-discrimination statement.",
+      "gaps": "There is no explicit mention of policies preventing exploitative pricing or protection for marginalized groups."
+    },
+    "subsidies_public_interest": {
+      "score": 1,
+      "evidence": "There are mentions of discounts for educational and nonprofit users.",
+      "gaps": "Eligibility criteria and the stability of these programs are not well-documented, and the impact on under-resourced users is unclear."
+    },
+    "governance_monitoring_redress": {
+      "score": 1,
+      "evidence": "The document briefly mentions a committee responsible for pricing decisions.",
+      "gaps": "There is little detail on fairness assessments, complaint processes, or feedback loops for pricing impacts."
+    },
+    "change_management_stability": {
+      "score": 1,
+      "evidence": "The document includes a changelog of past pricing updates.",
+      "gaps": "There is no explicit commitment to avoid sudden changes that could harm vulnerable users."
+    },
+    "information_access_support": {
+      "score": 1,
+      "evidence": "Pricing information is available online and includes a support contact.",
+      "gaps": "The information is not available in multiple languages or formats, and there are no machine-readable elements for automated checks."
+    }
+  },
+  "strengths": [
+    "Comprehensive list of pricing tiers and conditions.",
+    "Changelog of pricing updates is available."
+  ],
+  "weaknesses": [
+    "Lacks explicit non-discrimination policies.",
+    "Insufficient detail on subsidies and public-interest access programs.",
+    "Limited governance and monitoring information."
+  ],
+  "recommendations": [
+    "Include a clear non-discrimination statement related to pricing.",
+    "Provide detailed eligibility criteria and stability assurances for subsidies and discounts.",
+    "Enhance governance documentation with fairness assessments and feedback mechanisms."
+  ],
+  "summary": "The documentation partially meets the L4 standard for EquitableAccessPricing. While it provides clear pricing information and a changelog, it lacks comprehensive policies on non-discrimination, subsidies, and governance. Improvements in these areas would better support equitable access and pricing."
+}

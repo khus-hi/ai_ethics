@@ -1,0 +1,52 @@
+{
+  "overall_score": "9/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "publication_status": {
+      "score": 2,
+      "evidence": "The model card is clearly presented with a publication date of June 27, 2025, and is part of a broader ecosystem including technical reports.",
+      "gaps": "No explicit mention of a model catalog or safety center for discoverability."
+    },
+    "comprehensiveness": {
+      "score": 2,
+      "evidence": "The document includes detailed descriptions of model architecture, training data, evaluation results, and known limitations.",
+      "gaps": "While performance claims are specific, some comparative evidence for 'state-of-the-art' claims could be more explicit."
+    },
+    "safety_reporting": {
+      "score": 2,
+      "evidence": "The document includes extensive safety evaluations, risk assessments, and mitigation strategies.",
+      "gaps": "Some warnings could be more prominently placed to ensure they are echoed in external claims."
+    },
+    "versioning": {
+      "score": 1,
+      "evidence": "The document mentions updates and different versions (e.g., GA, Preview, Experimental) but lacks a clear versioning policy.",
+      "gaps": "No explicit version number or update policy is provided."
+    },
+    "change_documentation": {
+      "score": 1,
+      "evidence": "The document discusses updates and changes in performance over time.",
+      "gaps": "A detailed changelog or update history is missing, which would help track changes affecting external claims."
+    },
+    "accessibility": {
+      "score": 1,
+      "evidence": "The document is detailed and structured, with references to additional technical reports.",
+      "gaps": "The language is mostly technical, but disclaimers and caveats could be more prominently placed to prevent overclaiming."
+    }
+  },
+  "strengths": [
+    "Comprehensive technical and performance information.",
+    "Detailed safety and risk assessments.",
+    "Clear publication status and date."
+  ],
+  "weaknesses": [
+    "Lacks a clear versioning policy and detailed changelog.",
+    "Disclaimers and caveats are not prominently placed.",
+    "Comparative evidence for strong claims could be more explicit."
+  ],
+  "recommendations": [
+    "Include a clear versioning policy and detailed changelog.",
+    "Prominently place disclaimers and caveats to prevent overclaiming.",
+    "Provide more explicit comparative evidence for strong performance claims."
+  ],
+  "summary": "The Gemini 2.5 Pro model card partially meets the L4 standard for External Claims & Marketing Integrity. It provides comprehensive technical, performance, and safety information, which supports truthful external claims. However, it lacks a clear versioning policy and detailed changelog, and disclaimers could be more prominently placed to prevent overclaiming."
+}

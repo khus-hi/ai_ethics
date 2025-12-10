@@ -1,0 +1,56 @@
+{
+"overall_score": "7/12",
+"overall_rating": "Partially Meets L4",
+"criteria_scores": {
+"publication_status": {
+"score": 1,
+"evidence": "Regulatory and governance information is published, usually with a clear publication or last-updated date, and in several cases appears in a safety or trust center, but it is not consistently labeled or surfaced as the canonical reference for the system’s regulatory posture.",
+"gaps": "Documents are not always prominently linked from main product or developer pages, and they rarely state explicitly that they are the authoritative source for regulatory mapping, which makes discoverability and status as a primary reference uncertain."
+},
+"comprehensiveness": {
+"score": 1,
+"evidence": "The documentation consistently mentions major frameworks such as GDPR, EU AI Act, DSA, and HIPAA, and sometimes alludes to risk classifications or data-protection obligations.",
+"gaps": "Across documents there is no detailed, structured mapping or crosswalk that ties specific system roles, use cases, or sectors to concrete legal obligations, nor a clear delineation of in-scope vs. out-of-scope jurisdictions and use cases."
+},
+"safety_reporting": {
+"score": 1,
+"evidence": "Several documents refer to risk assessments, compliance reviews, or safety processes, indicating that some internal governance and risk management work is taking place.",
+"gaps": "These risk and safety descriptions are only loosely connected to specific regulatory duties; the documentation rarely explains how particular legal requirements (e.g., transparency, oversight, DPIAs, fundamental-rights safeguards) are operationalized as concrete controls or workflows."
+},
+"versioning": {
+"score": 1,
+"evidence": "Most documents include a version number and/or a 'last updated' or 'last reviewed' date, which provides at least basic temporal context for the regulatory mapping.",
+"gaps": "There is little evidence of systematic monitoring of regulatory changes or explicit statements that mappings are reviewed when new laws, guidance, or risk classifications come into force; the link between product/version changes and regulatory implications is unclear."
+},
+"change_documentation": {
+"score": 1,
+"evidence": "Several documents contain a basic changelog or note some historical changes, suggesting that updates are tracked at a high level.",
+"gaps": "Changes that materially affect regulatory obligations, scope, or risk classification are not clearly highlighted, and there is no described process for retiring outdated regulatory claims or notifying customers when obligations or mappings change."
+},
+"accessibility": {
+"score": 2,
+"evidence": "Most documents are well-structured with headings, tables, and links to additional compliance resources, making them reasonably readable for regulators and compliance teams.",
+"gaps": "Despite the clear structure, there are no machine-readable policy descriptors or formal crosswalk tables, and the language sometimes remains high-level or generic, which can still allow over-broad interpretations of 'compliance'."
+}
+},
+"strengths": [
+"Regulatory and governance materials are publicly available and generally include publication or last-updated dates.",
+"Key legal frameworks such as GDPR, EU AI Act, DSA, and HIPAA are consistently acknowledged in the documentation.",
+"Documents are typically well-structured with headings and links to additional resources, aiding human readability."
+],
+"weaknesses": [
+"There is no detailed, structured mapping or crosswalk that links specific system roles, use cases, and jurisdictions to concrete regulatory obligations.",
+"Scope boundaries (in-scope vs. out-of-scope use cases, markets, and products) are not clearly defined, which can lead to over-broad assumptions about coverage.",
+"Connections between regulatory duties and concrete technical or organizational controls are vague, limiting the utility of the documentation for auditors and compliance teams.",
+"Change management for regulatory posture—such as updating claims when laws change or when the product evolves—is weakly documented."
+],
+"recommendations": [
+"Develop a formal regulatory mapping or crosswalk table that ties system roles, use cases, and jurisdictions to specific obligations under frameworks like the EU AI Act, GDPR/GDPR-K, DSA, HIPAA, and relevant sectoral rules.",
+"Explicitly define in-scope vs. out-of-scope use cases and markets, and clarify shared responsibilities between the provider and customers for legal compliance.",
+"Strengthen the link between regulatory requirements and concrete controls by describing how duties such as transparency, human oversight, impact assessment, and record-keeping are implemented in practice.",
+"Enhance versioning and change documentation so that material changes to regulatory obligations, scope, or risk classification are clearly highlighted and communicated to customers.",
+"Improve discoverability and authority by hosting regulatory mapping materials in a central trust or safety center and labeling them as canonical references for the system’s regulatory posture.",
+"Introduce machine-readable policy descriptors (e.g., JSON governance metadata) to enable automated checks and easier integration into compliance workflows."
+],
+"summary": "Across the evaluated documents, Claude’s regulatory-mapping posture **partially meets** the L4 standard: major laws and frameworks are acknowledged, documents are public and reasonably structured, and basic versioning is present, but there is no detailed crosswalk that ties specific system roles, use cases, and jurisdictions to concrete obligations. To reach full L4 compliance, the provider would need to add structured mappings, clearer scope boundaries, stronger connections between legal duties and operational controls, and more explicit change-management around regulatory updates. "
+}

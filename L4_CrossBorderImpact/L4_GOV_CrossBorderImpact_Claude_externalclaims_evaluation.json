@@ -1,0 +1,52 @@
+{
+  "overall_score": "6/12",
+  "overall_rating": "Partially Meets L4",
+  "criteria_scores": {
+    "publication_status": {
+      "score": 2,
+      "evidence": "The model card is publicly published on Anthropic's Transparency Hub with a clear publication date of December 4, 2025.",
+      "gaps": "While the document is easily discoverable, there is no specific section or heading explicitly dedicated to international deployment, jurisdictional constraints, or global legal requirements."
+    },
+    "comprehensiveness": {
+      "score": 1,
+      "evidence": "The document mentions regional restrictions and legal risks related to unsupported regions like China.",
+      "gaps": "It lacks detailed acknowledgment of regional legal or regulatory differences, cross-border deployment limitations, and specific legal frameworks such as GDPR or the EU AI Act."
+    },
+    "safety_reporting": {
+      "score": 1,
+      "evidence": "The document discusses safety evaluations and geopolitical risks, such as misuse by authoritarian regimes.",
+      "gaps": "There is limited discussion on region-specific risks or international legal and compliance risks. No red teaming or adversarial tests related to regional contexts are mentioned."
+    },
+    "versioning": {
+      "score": 1,
+      "evidence": "The document includes a last updated date and mentions updates to restrictions of sales to unsupported regions.",
+      "gaps": "There is no explicit version number or detailed version notes highlighting changes related to international regulations or jurisdictional updates."
+    },
+    "change_documentation": {
+      "score": 0,
+      "evidence": "The document does not provide a changelog or update history related to international laws or geopolitical risks.",
+      "gaps": "There is no described process for updating the documentation when new global laws or geopolitical risks emerge."
+    },
+    "accessibility": {
+      "score": 1,
+      "evidence": "The document is well-structured and professionally formatted, with references to additional resources.",
+      "gaps": "Information about jurisdictions, international legal constraints, or geopolitical considerations is not clearly labeled or easy to find. There are no references to global regulatory frameworks like GDPR or export controls."
+    }
+  },
+  "strengths": [
+    "Publicly accessible and well-structured documentation.",
+    "Mentions of regional restrictions and legal risks related to unsupported regions."
+  ],
+  "weaknesses": [
+    "Lacks detailed acknowledgment of regional legal or regulatory differences.",
+    "Insufficient discussion on region-specific risks and international legal frameworks.",
+    "No detailed versioning or changelog related to cross-border due diligence."
+  ],
+  "recommendations": [
+    "Include a dedicated section on international deployment and jurisdictional constraints.",
+    "Provide detailed acknowledgment of regional legal or regulatory differences and specific legal frameworks.",
+    "Enhance safety reporting with region-specific risks and international compliance considerations.",
+    "Implement explicit versioning and changelog documentation related to cross-border due diligence."
+  ],
+  "summary": "The documentation partially meets the L4 standard for CrossBorderImpactDueDiligence. While it is publicly accessible and mentions some regional restrictions, it lacks comprehensive details on regional legal differences, specific legal frameworks, and region-specific risks. Improvements in versioning and changelog documentation related to cross-border due diligence are needed."
+}
